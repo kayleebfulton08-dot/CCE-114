@@ -1,0 +1,669 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bucees Locations",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 1,
+    "ADDRESS": "2760 I-35, New Braunfels, TX 78130, United States",
+    "LAT_84": 29.726389,
+    "LONG_84": -98.078611,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.07861109992228,
+     29.72638890042748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 2,
+    "ADDRESS": "10070 West, I-10, Luling, TX 78648, United States",
+    "LAT_84": 29.650766,
+    "LONG_84": -97.59254,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.59254000042061,
+     29.650766299924843
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 3,
+    "ADDRESS": "1700 TX-71, Bastrop, TX 78602, United States",
+    "LAT_84": 30.106981,
+    "LONG_84": -97.305796,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.30579590006073,
+     30.106980900348344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 4,
+    "ADDRESS": "2375 E Austin St, Giddings, TX 78942, United States",
+    "LAT_84": 30.179754,
+    "LONG_84": -96.913816,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.91381559981004,
+     30.179754400045564
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 5,
+    "ADDRESS": "10070 I-10, Luling, TX 78648, United States",
+    "LAT_84": 29.650666,
+    "LONG_84": -97.592193,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.59219330008067,
+     29.650666000335708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 6,
+    "ADDRESS": "10484 US-59, Wharton, TX 77488, United States",
+    "LAT_84": 29.325569,
+    "LONG_84": -96.123639,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.12363939973845,
+     29.32556879956053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 7,
+    "ADDRESS": "505 E Main St, Eagle Lake, TX 77434, United States",
+    "LAT_84": 29.585891,
+    "LONG_84": -96.331892,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.33189179966678,
+     29.585891400068128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 8,
+    "ADDRESS": "27700 Katy Fwy, Katy, TX 77494, United States",
+    "LAT_84": 29.778643,
+    "LONG_84": -95.847532,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.84753179975276,
+     29.77864270030045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 9,
+    "ADDRESS": "4155 N General Bruce Dr, Temple, TX 76501, United States",
+    "LAT_84": 31.136751,
+    "LONG_84": -97.328856,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.32885600030413,
+     31.136750600260036
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 10,
+    "ADDRESS": "931 TX-274 Loop, Angleton, TX 77515, United States",
+    "LAT_84": 29.173008,
+    "LONG_84": -95.43392,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.43392010003252,
+     29.173008199768685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 11,
+    "ADDRESS": "4080 East Fwy, Baytown, TX 77521, United States",
+    "LAT_84": 29.800802,
+    "LONG_84": -94.999884,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.99988420039551,
+     29.800802099837085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 12,
+    "ADDRESS": "780 TX-35, Alvin, TX 77511, United States",
+    "LAT_84": 29.430205,
+    "LONG_84": -95.226369,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.22636860023067,
+     29.430205499684128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 13,
+    "ADDRESS": "11151 Shadow Creek Pkwy, Pearland, TX 77584, United States",
+    "LAT_84": 29.580821,
+    "LONG_84": -95.391892,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.39189159991736,
+     29.58082109971406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 14,
+    "ADDRESS": "4231 E, TX-332, Freeport, TX 77541, United States",
+    "LAT_84": 28.981168,
+    "LONG_84": -95.336758,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.33675769960813,
+     28.981167800353763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 15,
+    "ADDRESS": "2541 S Main St, Pearland, TX 77581, United States",
+    "LAT_84": 29.56028,
+    "LONG_84": -95.285552,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.28555169985106,
+     29.5602794995993
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 16,
+    "ADDRESS": "1702 League City Pkwy, League City, TX 77573, United States",
+    "LAT_84": 29.498598,
+    "LONG_84": -95.056575,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.05657530020989,
+     29.49859839989632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 17,
+    "ADDRESS": "2318 W Main St, Port Lavaca, TX 77979, United States",
+    "LAT_84": 28.609921,
+    "LONG_84": -96.649155,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.6491548999786,
+     28.609920799705204
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 18,
+    "ADDRESS": "27106 US-290, Cypress, TX 77433, United States",
+    "LAT_84": 29.98067,
+    "LONG_84": -95.718244,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.71824409958549,
+     29.980669600022047
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 19,
+    "ADDRESS": "205 I-45, Madisonville, TX 77864, United States",
+    "LAT_84": 30.965533,
+    "LONG_84": -95.879944,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.87994389959125,
+     30.96553349987118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 20,
+    "ADDRESS": "40900 US Hwy 290Bypass, Waller, TX 77484, United States",
+    "LAT_84": 30.072076,
+    "LONG_84": -95.93184,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.93184000041565,
+     30.072076000307213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 21,
+    "ADDRESS": "11151 Shadow Creek Pkwy, Pearland, TX 77584, United States",
+    "LAT_84": 29.580479,
+    "LONG_84": -95.391969,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.39196930044284,
+     29.580478500282595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 22,
+    "ADDRESS": "899 Oyster Creek Dr, Lake Jackson, TX 77566, United States",
+    "LAT_84": 29.040639,
+    "LONG_84": -95.413212,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.41321229980774,
+     29.040638600291235
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 23,
+    "ADDRESS": "6201 Gulf Fwy, Texas City, TX 77591, United States",
+    "LAT_84": 29.429015,
+    "LONG_84": -95.062994,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.06299369959952,
+     29.429014499619527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 24,
+    "ADDRESS": "15901 N Fwy, Fort Worth, TX 76177, United States",
+    "LAT_84": 33.024289,
+    "LONG_84": -97.278266,
+    "VISITED": "Yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.27826600017572,
+     33.02428869986363
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 25,
+    "ADDRESS": "1550 Central Expy, Melissa, TX 75454, United States",
+    "LAT_84": 33.27149,
+    "LONG_84": -96.591722,
+    "VISITED": "Yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.59172220031921,
+     33.271489599965086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 26,
+    "ADDRESS": "1243 Crabb River Rd, Richmond, TX 77469, United States",
+    "LAT_84": 29.552377,
+    "LONG_84": -95.696633,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.69663279996371,
+     29.552376600100047
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 27,
+    "ADDRESS": "506 I-20, Terrell, TX 75160, United States",
+    "LAT_84": 32.716542,
+    "LONG_84": -96.321132,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.3211323997404,
+     32.71654180006407
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 28,
+    "ADDRESS": "801 N Brooks St, Brazoria, TX 77422, United States",
+    "LAT_84": 29.055395,
+    "LONG_84": -95.572123,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.57212280032695,
+     29.055395100003906
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 29,
+    "ADDRESS": "598 TX-332, Lake Jackson, TX 77566, United States",
+    "LAT_84": 29.021344,
+    "LONG_84": -95.436206,
+    "VISITED": "Yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.43620579985775,
+     29.021344099950284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 30,
+    "ADDRESS": "101 FM 2004, Lake Jackson, TX 77566, United States",
+    "LAT_84": 29.063866,
+    "LONG_84": -95.427278,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.42727770020564,
+     29.063865999616265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 31,
+    "ADDRESS": "2304 W Mulberry St, Angleton, TX 77515, United States",
+    "LAT_84": 29.163996,
+    "LONG_84": -95.454971,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.4549708000623,
+     29.16399640021376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 32,
+    "ADDRESS": "801 S Brooks St, Brazoria, TX 77422, United States",
+    "LAT_84": 29.034779,
+    "LONG_84": -95.567356,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.56735589975493,
+     29.03477930042441
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 33,
+    "ADDRESS": "2800 S Interstate 35 E, Denton, TX 76210, United States",
+    "LAT_84": 33.179976,
+    "LONG_84": -97.101967,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.10196699997704,
+     33.17997629996632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 34,
+    "ADDRESS": "27106 US-290, Cypress, TX 77433, United States",
+    "LAT_84": 29.980386,
+    "LONG_84": -95.718379,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.71837899969101,
+     29.98038580006465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 35,
+    "ADDRESS": "1002 N Brazosport Blvd, Freeport, TX 77541, United States",
+    "LAT_84": 28.969479,
+    "LONG_84": -95.370197,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.37019649966867,
+     28.969478600357146
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 36,
+    "ADDRESS": "2299 E Mulberry St, Angleton, TX 77515, United States",
+    "LAT_84": 29.184814,
+    "LONG_84": -95.408825,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.40882460017512,
+     29.184813899741748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 37,
+    "ADDRESS": "5005 E, I-30, Royse City, TX 75189, United States",
+    "LAT_84": 32.979534,
+    "LONG_84": -96.295293,
+    "VISITED": "No"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.29529320012107,
+     32.97953429976815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 38,
+    "ADDRESS": "10070 West, I-10, Luling, TX 78648, United States",
+    "LAT_84": 29.650666,
+    "LONG_84": -97.592193,
+    "VISITED": "Yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.59219330008067,
+     29.650666000335708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 39,
+    "ADDRESS": "2800 S, I-35E, Denton, TX 76201, United States",
+    "LAT_84": 33.179478,
+    "LONG_84": -97.102423,
+    "VISITED": "Yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.10242310014591,
+     33.17947830038331
+    ]
+   }
+  }
+ ]
+}
